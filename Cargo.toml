@@ -1,0 +1,13 @@
+[package]
+name = "llm-structured-retry"
+version = "0.1.0"
+edition = "2021"
+description = "Retry LLM calls by injecting previous error as a follow-up user message"
+license = "MIT"
+repository = "https://github.com/MukundaKatta/llm-structured-retry-rs"
+keywords = ["llm", "retry", "structured", "output", "agent"]
+categories = ["text-processing"]
+exclude = ["target/*", ".github/*", "*.log"]
+
+[dependencies]
+serde_json = "1"
