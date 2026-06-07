@@ -1,0 +1,12 @@
+# Compiled output
+/target
+
+# Cargo.lock is not committed for library crates
+Cargo.lock
+
+# Backup files
+**/*.rs.bk
+
+# Editor/OS noise
+*.log
+.DS_Store
